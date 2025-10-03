@@ -1,0 +1,15 @@
+# Node dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local env files
+.env*
+!.env.example
+
+# System files
+.DS_Store
+
+# Logs
+*.log
